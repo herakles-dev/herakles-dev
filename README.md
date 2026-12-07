@@ -31,7 +31,7 @@ I run an agentic development practice at
 
 <p align="left">
 <!--START_SECTION:contribs-->
-3,191 contributions in the last year
+3,384 contributions in the last year
 <!--END_SECTION:contribs-->
 </p>
 
@@ -99,10 +99,10 @@ plenty of code by hand. I don't ship demos.
 - **[MisterMcFlyXXVI/Zodiac#4](https://github.com/MisterMcFlyXXVI/Zodiac/pull/4)** &nbsp;`⭐ 0` — Research log: Z32 radians & inches reading (map channel not feasible) · `2026-11-23`
 - **[MisterMcFlyXXVI/Zodiac#2](https://github.com/MisterMcFlyXXVI/Zodiac/pull/2)** &nbsp;`⭐ 0` — Refuse badly typed queue files instead of crashing every run · `2026-11-23`
 - **[MisterMcFlyXXVI/Zodiac#1](https://github.com/MisterMcFlyXXVI/Zodiac/pull/1)** &nbsp;`⭐ 0` — Stop the empty-run loop (explorer scan + idle runs don't chain) · `2026-11-23`
-- **[affaan-m/ECC#2966](https://github.com/affaan-m/ECC/pull/2966)** &nbsp;`⭐ 314k` — fix(agents): list files the sanitizer cannot read · `2026-10-11`
-- **[google-deepmind/formal-conjectures#5481](https://github.com/google-deepmind/formal-conjectures/pull/5481)** &nbsp;`⭐ 1.4k` — feat(ErdosProblems/672): link an external Lean proof of erdos_672.variants.euler · `2026-09-18`
-- **[google-deepmind/formal-conjectures#5425](https://github.com/google-deepmind/formal-conjectures/pull/5425)** &nbsp;`⭐ 1.4k` — feat(ErdosProblems/399): prove erdos_399.variants.cambie · `2026-09-18`
-- **[affaan-m/ECC#1036](https://github.com/affaan-m/ECC/pull/1036)** &nbsp;`⭐ 314k` — feat(agents,skills): add opensource-pipeline — 3-agent workflow for safe public releases · `2026-03-31`
+- **[affaan-m/ECC#2966](https://github.com/affaan-m/ECC/pull/2966)** &nbsp;`⭐ 318k` — fix(agents): list files the sanitizer cannot read · `2026-10-11`
+- **[google-deepmind/formal-conjectures#5481](https://github.com/google-deepmind/formal-conjectures/pull/5481)** &nbsp;`⭐ 1.5k` — feat(ErdosProblems/672): link an external Lean proof of erdos_672.variants.euler · `2026-09-18`
+- **[google-deepmind/formal-conjectures#5425](https://github.com/google-deepmind/formal-conjectures/pull/5425)** &nbsp;`⭐ 1.5k` — feat(ErdosProblems/399): prove erdos_399.variants.cambie · `2026-09-18`
+- **[affaan-m/ECC#1036](https://github.com/affaan-m/ECC/pull/1036)** &nbsp;`⭐ 318k` — feat(agents,skills): add opensource-pipeline — 3-agent workflow for safe public releases · `2026-03-31`
 <!--END_SECTION:merges-->
 
 Two of those are original Lean 4 proofs closing Erdős problems in Google DeepMind's
